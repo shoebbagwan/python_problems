@@ -1,4 +1,4 @@
-#code to print the largest numbers 
+#code to print the largest number in the list
 numbers = [12,14,15,16,29,30]
 
 largest = numbers[0]
